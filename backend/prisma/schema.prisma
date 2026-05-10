@@ -1,0 +1,108 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Hotel {
+  id            String   @id @default(uuid())
+  name          String
+  region        String?
+  onboardedAt   DateTime @default(now())
+  status        String   @default("active")
+  apiKey        String?  @unique
+  externalSyncToken String?
+  bankTokenRef  String?
+  
+  guests        Guest[]
+  rooms         Room[]
+  reservations  Reservation[]
+  events        Event[]
+  staffSchedules StaffSchedule[]
+}
+
+model Guest {
+  id              String   @id @default(uuid())
+  hotelId         String
+  name            String
+  contact         String?
+  preferencesJson String?  // Store as stringified JSON for SQLite
+  loyaltyTier     String   @default("basic")
+  createdAt       DateTime @default(now())
+  
+  hotel           Hotel    @relation(fields: [hotelId], references: [id])
+  reservations    Reservation[]
+  transactions    Transaction[]
+}
+
+model Room {
+  id           String   @id @default(uuid())
+  hotelId      String
+  type         String
+  floor        Int?
+  status       String   @default("available")
+  amenitiesJson String?
+  baseRate     Float
+  
+  hotel        Hotel    @relation(fields: [hotelId], references: [id])
+  reservations Reservation[]
+}
+
+model Reservation {
+  id                String   @id @default(uuid())
+  guestId           String
+  hotelId           String
+  roomId            String
+  checkIn           DateTime
+  checkOut          DateTime
+  status            String   @default("confirmed")
+  pricingSnapshotJson String?
+  
+  hotel             Hotel    @relation(fields: [hotelId], references: [id])
+  guest             Guest    @relation(fields: [guestId], references: [id])
+  room              Room     @relation(fields: [roomId], references: [id])
+}
+
+model Event {
+  id            String   @id @default(uuid())
+  hotelId       String
+  type          String
+  title         String   // Changed from name
+  guestCount    Int      // Changed from capacity
+  date          DateTime
+  startTime     String
+  endTime       String
+  location      String
+  status        String   @default("planned")
+  resourcesJson String?
+  
+  hotel         Hotel    @relation(fields: [hotelId], references: [id])
+}
+
+model Transaction {
+  id        String   @id @default(uuid())
+  guestId   String
+  hotelId   String
+  amount    Float
+  currency  String   @default("ETB")
+  source    String   @default("internal")
+  status    String   @default("pending")
+  createdAt DateTime @default(now())
+  
+  guest     Guest    @relation(fields: [guestId], references: [id])
+}
+
+model StaffSchedule {
+  id          String   @id @default(uuid())
+  hotelId     String
+  staffId     String?
+  staffName   String?
+  role        String
+  shiftStart  DateTime
+  shiftEnd    DateTime
+  aiGenerated Boolean  @default(false)
+  
+  hotel       Hotel    @relation(fields: [hotelId], references: [id])
+}

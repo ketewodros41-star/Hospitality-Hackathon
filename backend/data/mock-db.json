@@ -1,0 +1,476 @@
+{
+  "hotels": [
+    {
+      "id": "mock-hotel-id",
+      "name": "Kuriftu Resort & Spa",
+      "region": "Bishoftu",
+      "status": "active",
+      "apiKey": "tenet_live_0ce061156427"
+    }
+  ],
+  "guests": [
+    {
+      "id": "guest-1",
+      "hotelId": "mock-hotel-id",
+      "name": "Mulugeta Tesfaye",
+      "contact": "mulugeta.tesfaye@example.com",
+      "loyaltyTier": "platinum",
+      "preferencesJson": "{\"roomView\":\"lake\",\"spa\":\"deep tissue\",\"diet\":\"vegetarian\"}",
+      "createdAt": "2026-03-02T10:00:00.000Z"
+    },
+    {
+      "id": "guest-2",
+      "hotelId": "mock-hotel-id",
+      "name": "Sara Bekele",
+      "contact": "sara.bekele@example.com",
+      "loyaltyTier": "gold",
+      "preferencesJson": "{\"bedType\":\"king\",\"airportTransfer\":true}",
+      "createdAt": "2026-03-12T09:00:00.000Z"
+    },
+    {
+      "id": "guest-3",
+      "hotelId": "mock-hotel-id",
+      "name": "Henok Alemu",
+      "contact": "henok.alemu@example.com",
+      "loyaltyTier": "silver",
+      "preferencesJson": "{\"lateCheckout\":true}",
+      "createdAt": "2026-03-18T14:20:00.000Z"
+    },
+    {
+      "id": "guest-1f52bef5",
+      "hotelId": "mock-hotel-id",
+      "name": "Browser Test Guest",
+      "contact": "browser.guest@example.com",
+      "loyaltyTier": "gold",
+      "preferencesJson": "{\"spa\":\"yes\"}",
+      "createdAt": "2026-04-02T21:58:13.500Z"
+    },
+    {
+      "id": "guest-e027bbaf",
+      "hotelId": "mock-hotel-id",
+      "name": "madi",
+      "contact": "0911222222",
+      "loyaltyTier": "basic",
+      "preferencesJson": "{}",
+      "createdAt": "2026-04-02T22:03:16.240Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-204",
+      "hotelId": "mock-hotel-id",
+      "name": "Room 204",
+      "type": "Lake Deluxe",
+      "floor": 2,
+      "status": "occupied",
+      "amenities": [
+        "Lake View",
+        "Balcony",
+        "Breakfast"
+      ],
+      "baseRate": 5800
+    },
+    {
+      "id": "room-305",
+      "hotelId": "mock-hotel-id",
+      "name": "Room 305",
+      "type": "Garden Suite",
+      "floor": 3,
+      "status": "available",
+      "amenities": [
+        "Garden Deck",
+        "Fireplace",
+        "Breakfast"
+      ],
+      "baseRate": 6300
+    },
+    {
+      "id": "room-402",
+      "hotelId": "mock-hotel-id",
+      "name": "Suite 402",
+      "type": "Executive Suite",
+      "floor": 4,
+      "status": "occupied",
+      "amenities": [
+        "Lake View",
+        "Mini Bar",
+        "Spa Access"
+      ],
+      "baseRate": 7400
+    },
+    {
+      "id": "room-501",
+      "hotelId": "mock-hotel-id",
+      "name": "Villa 501",
+      "type": "Presidential Villa",
+      "floor": 5,
+      "status": "occupied",
+      "amenities": [
+        "Private Pool",
+        "Butler",
+        "Airport Transfer"
+      ],
+      "baseRate": 14800
+    }
+  ],
+  "reservations": [
+    {
+      "id": "RSV-9942",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-1",
+      "roomId": "room-402",
+      "checkIn": "2026-04-03T14:00:00.000Z",
+      "checkOut": "2026-04-06T11:00:00.000Z",
+      "status": "confirmed",
+      "pricingSnapshotJson": "{\"nightlyRate\":7400,\"nights\":3}",
+      "folioItems": [
+        {
+          "id": "folio-1",
+          "label": "Accommodation Charges",
+          "amount": 17400
+        },
+        {
+          "id": "folio-2",
+          "label": "F&B Lakeside Restaurant",
+          "amount": 2150.5
+        },
+        {
+          "id": "folio-3",
+          "label": "VAT (15%)",
+          "amount": 2932.58
+        }
+      ],
+      "createdAt": "2026-03-31T10:00:00.000Z"
+    },
+    {
+      "id": "RSV-9951",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-2",
+      "roomId": "room-305",
+      "checkIn": "2026-04-08T14:00:00.000Z",
+      "checkOut": "2026-04-11T11:00:00.000Z",
+      "status": "pending",
+      "pricingSnapshotJson": "{\"nightlyRate\":6300,\"nights\":3}",
+      "folioItems": [],
+      "createdAt": "2026-04-01T12:30:00.000Z"
+    },
+    {
+      "id": "RSV-9930",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-3",
+      "roomId": "room-204",
+      "checkIn": "2026-03-24T14:00:00.000Z",
+      "checkOut": "2026-03-27T11:00:00.000Z",
+      "status": "completed",
+      "pricingSnapshotJson": "{\"nightlyRate\":5800,\"nights\":3}",
+      "folioItems": [],
+      "createdAt": "2026-03-20T09:30:00.000Z"
+    },
+    {
+      "id": "RSV-4129",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-2",
+      "roomId": "room-501",
+      "checkIn": "2026-04-22T14:00:00.000Z",
+      "checkOut": "2026-04-24T11:00:00.000Z",
+      "status": "confirmed",
+      "pricingSnapshotJson": "{\"nightlyRate\":14800,\"nights\":2}",
+      "folioItems": [],
+      "createdAt": "2026-04-02T21:58:39.677Z"
+    },
+    {
+      "id": "RSV-8585",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-e027bbaf",
+      "roomId": "room-204",
+      "checkIn": "2026-04-09T14:00:00.000Z",
+      "checkOut": "2026-04-30T11:00:00.000Z",
+      "status": "confirmed",
+      "pricingSnapshotJson": "{\"nightlyRate\":5800,\"nights\":21}",
+      "folioItems": [],
+      "createdAt": "2026-04-02T22:03:43.688Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "hotelId": "mock-hotel-id",
+      "type": "wedding",
+      "title": "Lakeside Wedding Ceremony",
+      "guestCount": 120,
+      "date": "2026-04-12T00:00:00.000Z",
+      "startTime": "14:00",
+      "endTime": "22:30",
+      "location": "Jetty Lawn",
+      "status": "planned",
+      "priority": true,
+      "resourcesJson": "{\"notes\":\"Florist and jazz trio confirmed.\"}"
+    },
+    {
+      "id": "event-2",
+      "hotelId": "mock-hotel-id",
+      "type": "conference",
+      "title": "East Africa Hospitality Summit",
+      "guestCount": 240,
+      "date": "2026-04-15T00:00:00.000Z",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "location": "Grand Pavilion",
+      "status": "confirmed",
+      "priority": false,
+      "resourcesJson": "{\"notes\":\"AV rehearsal booked for 07:30.\"}"
+    },
+    {
+      "id": "event-d1d8433b",
+      "hotelId": "mock-hotel-id",
+      "type": "conference",
+      "title": "Browser Smoke Event",
+      "guestCount": 45,
+      "date": "2026-04-20T00:00:00.000Z",
+      "startTime": "10:00",
+      "endTime": "13:00",
+      "location": "Sky Deck",
+      "status": "planned",
+      "priority": false,
+      "resourcesJson": "{\"notes\":\"\"}"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn-12230553",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-1",
+      "reservationId": "RSV-9942",
+      "amount": 22483.08,
+      "currency": "ETB",
+      "status": "pending",
+      "source": "chapa",
+      "description": "Settlement for Stay #RSV-9942",
+      "txRef": "TENET-RSV-9942-1775167453825",
+      "providerReference": "chapa-mock",
+      "checkoutUrl": "http://localhost:5174/billing?tx_ref=TENET-RSV-9942-1775167453825&mock_chapa=1",
+      "createdAt": "2026-04-02T22:04:13.858Z"
+    },
+    {
+      "id": "txn-eea265ae",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-1",
+      "reservationId": "RSV-9942",
+      "amount": 22483.08,
+      "currency": "ETB",
+      "status": "pending",
+      "source": "chapa",
+      "description": "Settlement for Stay #RSV-9942",
+      "txRef": "TENET-RSV-9942-1775167447731",
+      "providerReference": "chapa-mock",
+      "checkoutUrl": "http://localhost:5174/billing?tx_ref=TENET-RSV-9942-1775167447731&mock_chapa=1",
+      "createdAt": "2026-04-02T22:04:07.766Z"
+    },
+    {
+      "id": "txn-15b06594",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-1",
+      "reservationId": "RSV-9942",
+      "amount": 22483.08,
+      "currency": "ETB",
+      "status": "completed",
+      "source": "chapa",
+      "description": "Settlement for Stay #RSV-9942",
+      "txRef": "TENET-RSV-9942-1775167094077",
+      "providerReference": "chapa-mock",
+      "checkoutUrl": "http://localhost:5174/billing?tx_ref=TENET-RSV-9942-1775167094077&mock_chapa=1",
+      "createdAt": "2026-04-02T21:58:14.120Z"
+    },
+    {
+      "id": "txn-1",
+      "hotelId": "mock-hotel-id",
+      "guestId": "guest-3",
+      "reservationId": "RSV-9930",
+      "amount": 20100,
+      "currency": "ETB",
+      "status": "completed",
+      "source": "frontdesk",
+      "description": "March stay settlement",
+      "txRef": "manual-rsv-9930",
+      "providerReference": "frontdesk-rsv-9930",
+      "checkoutUrl": "",
+      "createdAt": "2026-03-27T12:00:00.000Z"
+    }
+  ],
+  "staffSchedules": [
+    {
+      "id": "shift-1",
+      "hotelId": "mock-hotel-id",
+      "staffId": "staff-1",
+      "staffName": "Abeba",
+      "role": "Front Desk",
+      "shiftStart": "2026-04-03T08:00:00.000Z",
+      "shiftEnd": "2026-04-03T16:00:00.000Z",
+      "aiGenerated": false
+    },
+    {
+      "id": "shift-2",
+      "hotelId": "mock-hotel-id",
+      "staffId": "staff-2",
+      "staffName": "Kebede",
+      "role": "Housekeeping",
+      "shiftStart": "2026-04-03T09:00:00.000Z",
+      "shiftEnd": "2026-04-03T17:00:00.000Z",
+      "aiGenerated": false
+    },
+    {
+      "id": "shift-375e92f6",
+      "hotelId": "mock-hotel-id",
+      "staffId": "staff-opt-1",
+      "staffName": "Rahel",
+      "role": "Guest Experience",
+      "shiftStart": "2026-04-03T07:30:00.000Z",
+      "shiftEnd": "2026-04-03T15:30:00.000Z",
+      "aiGenerated": true
+    },
+    {
+      "id": "shift-bd8b7b84",
+      "hotelId": "mock-hotel-id",
+      "staffId": "staff-opt-2",
+      "staffName": "Tessema",
+      "role": "Maintenance",
+      "shiftStart": "2026-04-03T08:30:00.000Z",
+      "shiftEnd": "2026-04-03T16:30:00.000Z",
+      "aiGenerated": true
+    },
+    {
+      "id": "shift-2cdec352",
+      "hotelId": "mock-hotel-id",
+      "staffId": "staff-opt-3",
+      "staffName": "Lulit",
+      "role": "Housekeeping",
+      "shiftStart": "2026-04-03T09:00:00.000Z",
+      "shiftEnd": "2026-04-03T17:00:00.000Z",
+      "aiGenerated": true
+    }
+  ],
+  "maintenance": {
+    "alerts": [
+      {
+        "id": "alert-16aefd04",
+        "hotelId": "mock-hotel-id",
+        "item": "Housekeeping refresh",
+        "location": "Suite 402",
+        "status": "scheduled",
+        "priority": "medium",
+        "description": "Guest portal request for Mulugeta Tesfaye"
+      },
+      {
+        "id": "alert-3c0d6228",
+        "hotelId": "mock-hotel-id",
+        "item": "Housekeeping refresh",
+        "location": "Suite 402",
+        "status": "scheduled",
+        "priority": "medium",
+        "description": "Guest portal request for Mulugeta Tesfaye"
+      },
+      {
+        "id": "alert-87cd0737",
+        "hotelId": "mock-hotel-id",
+        "item": "Housekeeping refresh",
+        "location": "Suite 402",
+        "status": "scheduled",
+        "priority": "medium",
+        "description": "Guest portal request for Mulugeta Tesfaye"
+      },
+      {
+        "id": "alert-3779be9b",
+        "hotelId": "mock-hotel-id",
+        "item": "Room 204 minibar sensor",
+        "location": "Room 204",
+        "status": "critical",
+        "priority": "high",
+        "description": "Guest reported an alert on arrival."
+      },
+      {
+        "id": "alert-1",
+        "hotelId": "mock-hotel-id",
+        "item": "HVAC Filter",
+        "location": "Wing A",
+        "status": "critical",
+        "priority": "high",
+        "description": "Immediate replacement required."
+      },
+      {
+        "id": "alert-2",
+        "hotelId": "mock-hotel-id",
+        "item": "Pool Chlorine",
+        "location": "Leisure Area",
+        "status": "low_stock",
+        "priority": "medium",
+        "description": "Stock below 15%."
+      },
+      {
+        "id": "alert-3",
+        "hotelId": "mock-hotel-id",
+        "item": "Elevator 2",
+        "location": "Main Lobby",
+        "status": "scheduled",
+        "priority": "low",
+        "description": "Routine inspection in 48h."
+      }
+    ],
+    "inventory": [
+      {
+        "hotelId": "mock-hotel-id",
+        "item": "Luxury Linens",
+        "stock": 450,
+        "minThreshold": 100,
+        "unit": "pcs"
+      },
+      {
+        "hotelId": "mock-hotel-id",
+        "item": "Organic Soap",
+        "stock": 1200,
+        "minThreshold": 500,
+        "unit": "units"
+      },
+      {
+        "hotelId": "mock-hotel-id",
+        "item": "Arabica Coffee Beans",
+        "stock": 12,
+        "minThreshold": 20,
+        "unit": "kg"
+      }
+    ],
+    "planner": [
+      {
+        "id": "plan-1",
+        "hotelId": "mock-hotel-id",
+        "title": "Generator monthly test",
+        "scheduledFor": "2026-04-06T09:00:00.000Z",
+        "team": "Engineering"
+      },
+      {
+        "id": "plan-2",
+        "hotelId": "mock-hotel-id",
+        "title": "Spa boiler inspection",
+        "scheduledFor": "2026-04-07T11:00:00.000Z",
+        "team": "Facilities"
+      }
+    ]
+  },
+  "apiLogs": [
+    {
+      "id": "log-1",
+      "hotelId": "mock-hotel-id",
+      "path": "/v1/rooms",
+      "agent": "agent_GPT_4o",
+      "status": 200,
+      "time": "2m ago"
+    },
+    {
+      "id": "log-2",
+      "hotelId": "mock-hotel-id",
+      "path": "/v1/concierge",
+      "agent": "agent_Claude_3",
+      "status": 200,
+      "time": "14m ago"
+    }
+  ]
+}

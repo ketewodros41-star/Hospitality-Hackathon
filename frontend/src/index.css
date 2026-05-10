@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #C5A059;
+  /* Gold/Sand color for resort feel */
+  --primary-dark: #A68546;
+  --secondary: #1B2B3A;
+  /* Deep Navy */
+  --accent: #E8DCC4;
+  --background: #FDFCF9;
+  --surface: #FFFFFF;
+  --text-main: #2D3436;
+  --text-muted: #636E72;
+  --border: #E0E0E0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--text-main);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-primary {
+  @apply px-6 py-2.5 bg-[#C5A059] text-white rounded-lg font-medium transition-all duration-200 hover:bg-[#A68546] active:scale-95 shadow-lg shadow-[#C5A059]/20;
+}
+
+.input-field {
+  @apply w-full px-4 py-2.5 bg-white border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#C5A059]/30 focus:border-[#C5A059] outline-none transition-all;
+}
+
+.card {
+  @apply bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow p-6;
+}

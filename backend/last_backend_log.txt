@@ -1,0 +1,120 @@
+﻿npx : C:\Users\Davea\
+.gemini\antigravity\s
+cratch\hospitality re
+sort\backend\node_mod
+ules\@prisma\client\s
+rc\runtime\getPrismaC
+lient.ts:320
+At line:1 char:1
++ npx tsx 
+src/server.ts 2>&1 | 
+Out-File -FilePath 
+last_backend_log.txt 
+ ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo   
+           : 
+NotSpecified:     
+(C:\Users\Davea\...m 
+   
+aClient.ts:320:Strin 
+   g) [], 
+RemoteExcepti    on
+    + 
+FullyQualifiedErro   
+ rId : 
+NativeCommandE    
+rror
+ 
+        throw new Pri
+smaClientInitializati
+onError(
+              ^
+
+
+PrismaClientInitializ
+ationError: 
+`PrismaClient` needs 
+to be constructed 
+with a non-empty, 
+valid `PrismaClientOp
+tions`:
+
+```
+new PrismaClient({
+  ...
+})
+```
+
+or
+
+```
+constructor() {
+  super({ ... });
+}
+```
+          
+    at new t (C:\User
+s\Davea\.gemini\antig
+ravity\scratch\hospit
+ality resort\backend\
+node_modules\@prisma\
+client\src\runtime\ge
+tPrismaClient.ts:320:
+15)
+    at <anonymous> (C
+:\Users\Davea\.gemini
+\antigravity\scratch\
+hospitality resort\ba
+ckend\src\controllers
+\guestController.ts:5
+:16)
+    at 
+Object.<anonymous> (C
+:\Users\Davea\.gemini
+\antigravity\scratch\
+hospitality resort\ba
+ckend\src\controllers
+\guestController.ts:2
+1:28)
+    at 
+Module._compile (node
+:internal/modules/cjs
+/loader:1529:14)
+    at 
+Object.transformer (C
+:\Users\Davea\.gemini
+\antigravity\scratch\
+hospitality resort\ba
+ckend\node_modules\ts
+x\dist\register-D46fv
+sV_.cjs:3:1104)
+    at Module.load (n
+ode:internal/modules/
+cjs/loader:1275:32)
+    at Module._load (
+node:internal/modules
+/cjs/loader:1096:12)
+    at 
+Module.require (node:
+internal/modules/cjs/
+loader:1298:19)
+    at require (node:
+internal/modules/help
+ers:182:18)
+    at <anonymous> (C
+:\Users\Davea\.gemini
+\antigravity\scratch\
+hospitality resort\ba
+ckend\src\routes\gues
+tRoutes.ts:2:40) {
+  clientVersion: 
+'7.6.0',
+  errorCode: 
+undefined,
+  retryable: 
+undefined
+}
+
+Node.js v20.19.2
